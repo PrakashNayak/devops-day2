@@ -1,4 +1,4 @@
-echo "# devops-day2" >> README.md
+echo "# devops-day2-testing" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
